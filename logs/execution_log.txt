@@ -1,0 +1,23 @@
+Found 20 images
+GPU: Tesla T4
+img_19.pgm 512x512 GPU time 0.202 ms
+img_05.pgm 512x512 GPU time 0.048 ms
+img_16.pgm 512x512 GPU time 0.047 ms
+img_08.pgm 512x512 GPU time 0.051 ms
+img_07.pgm 512x512 GPU time 0.051 ms
+img_04.pgm 512x512 GPU time 0.049 ms
+img_06.pgm 512x512 GPU time 0.052 ms
+img_03.pgm 512x512 GPU time 0.050 ms
+img_18.pgm 512x512 GPU time 0.048 ms
+img_14.pgm 512x512 GPU time 0.052 ms
+img_09.pgm 512x512 GPU time 0.046 ms
+img_17.pgm 512x512 GPU time 0.051 ms
+img_11.pgm 512x512 GPU time 0.052 ms
+img_00.pgm 512x512 GPU time 0.050 ms
+img_10.pgm 512x512 GPU time 0.052 ms
+img_15.pgm 512x512 GPU time 0.051 ms
+img_13.pgm 512x512 GPU time 0.048 ms
+img_12.pgm 512x512 GPU time 0.052 ms
+img_01.pgm 512x512 GPU time 0.052 ms
+img_02.pgm 512x512 GPU time 0.046 ms
+TOTAL GPU time: 1.149 ms for 20 images
